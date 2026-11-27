@@ -49,8 +49,6 @@ html, body{ height: 100%; }
 html{
   overflow-x: hidden;
   width: 100%;
-  overscroll-behavior-y: none;
-  touch-action: pan-y;
 }
 body{
   margin: 0;
@@ -62,8 +60,6 @@ body{
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   max-width: 100vw;
-  overscroll-behavior-y: none;
-  touch-action: pan-y;
 }
 
 a{ color: inherit; }
@@ -77,8 +73,6 @@ img{ max-width: 100%; }
 }
 
 .topbar{
-  /* Keep the sticky header below the iPhone Dynamic Island/notch status area. */
-  padding-top: env(safe-area-inset-top, 0px);
   border-bottom: 1px solid var(--rule);
   background: var(--paper-raised);
   position: sticky;
@@ -88,7 +82,7 @@ img{ max-width: 100%; }
 .topbar-inner{
   max-width: 1280px;
   margin: 0 auto;
-  padding: 18px calc(28px + env(safe-area-inset-right, 0px)) 18px calc(28px + env(safe-area-inset-left, 0px));
+  padding: 18px 28px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -134,7 +128,7 @@ img{ max-width: 100%; }
   display: grid;
   grid-template-columns: 240px 1fr;
   gap: 32px;
-  padding: 28px calc(28px + env(safe-area-inset-right, 0px)) 28px calc(28px + env(safe-area-inset-left, 0px));
+  padding: 28px;
   flex: 1;
 }
 
@@ -196,10 +190,6 @@ img{ max-width: 100%; }
   right: 0;
   max-height: 60vh;
   overflow-y: auto;
-  overflow-x: hidden;
-  overscroll-behavior-y: contain;
-  -webkit-overflow-scrolling: touch;
-  touch-action: pan-y;
   background: var(--paper-raised);
   border: 1px solid var(--rule);
   border-radius: var(--radius-md);
@@ -315,10 +305,6 @@ img{ max-width: 100%; }
   top: 90px;
   max-height: calc(100vh - 110px);
   overflow-y: auto;
-  overflow-x: hidden;
-  overscroll-behavior-y: contain;
-  -webkit-overflow-scrolling: touch;
-  touch-action: pan-y;
   padding-right: 4px;
 }
 .chapter-list::-webkit-scrollbar{ width: 6px; }
@@ -856,7 +842,7 @@ img{ max-width: 100%; }
 /* ============ Footer ============ */
 .foot{
   border-top: 1px solid var(--rule);
-  padding: 18px calc(28px + env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) calc(28px + env(safe-area-inset-left, 0px));
+  padding: 18px 28px 28px;
   max-width: 1280px;
   margin: 0 auto;
   width: 100%;
@@ -870,7 +856,7 @@ img{ max-width: 100%; }
 
 /* ============ Responsive ============ */
 @media (max-width: 880px){
-  .layout{ grid-template-columns: 1fr; padding: 16px calc(16px + env(safe-area-inset-right, 0px)) 16px calc(16px + env(safe-area-inset-left, 0px)); gap: 18px; max-width: 100%; }
+  .layout{ grid-template-columns: 1fr; padding: 16px; gap: 18px; max-width: 100%; }
   .rail{ order: -1; min-width: 0; }
 
   /* replace horizontal-scroll subject/chapter strips with native selects --
@@ -878,7 +864,7 @@ img{ max-width: 100%; }
   .mobile-nav{ display: flex; }
   .subject-tabs, .rail-label, .chapter-list{ display: none; }
 
-  .topbar-inner{ padding: 14px calc(16px + env(safe-area-inset-right, 0px)) 14px calc(16px + env(safe-area-inset-left, 0px)); }
+  .topbar-inner{ padding: 14px 16px; }
   .brand-stats{ display: none; }
   .content-head-title h2{ font-size: 24px; }
 
