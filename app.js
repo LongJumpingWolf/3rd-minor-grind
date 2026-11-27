@@ -112,7 +112,9 @@
   const codeYear = (c) => {
     if (isInhouse(c)) { const m = c.match(/(\d{2})$/); return m ? 2000 + parseInt(m[1], 10) : META.maxYear; }
     const m = c.match(/-(\d{2})$/);
-    return m ? 2000 + parseInt(m[1], 10) : null;
+    if (!m) return null;
+    const n = parseInt(m[1], 10);
+    return n >= 90 ? 1900 + n : 2000 + n;
   };
   function transformItem(it) {
     const codes = it.codes.filter((c) => sourceFilter === "all" || (sourceFilter === "inhouse" ? isInhouse(c) : !isInhouse(c)));
@@ -1035,7 +1037,7 @@
     const explainEl = document.createElement("div");
     explainEl.className = "mcq-explain";
     explainEl.style.display = "none";
-    explainEl.innerHTML = `<b>Explanation:</b> ${escapeHtml(item.explanation)}`;
+    explainEl.innerHTML = item.explanation ? `<b>Explanation:</b> ${escapeHtml(item.explanation)}` : "";
 
     Object.entries(item.options).forEach(([letter, text]) => {
       const btn = document.createElement("button");
@@ -1050,7 +1052,7 @@
           else b.classList.add("dim");
         });
         if (letter !== correctLetterLower) btn.classList.add("incorrect");
-        explainEl.style.display = "block";
+        if (item.explanation) explainEl.style.display = "block";
       });
       optsWrap.appendChild(btn);
     });
