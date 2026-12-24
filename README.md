@@ -8,7 +8,7 @@ Sister site to [2nd-Prof-Grind](https://github.com/LongJumpingWolf/2nd-Prof-Grin
 
 **Sources (Source filter):**
 - **In-house**: LTMMC Sion papers (tag `LTMMC-26`, March 2026).
-- **MUHS**: university questions (S = Summer, W = Winter, two-digit year). PSM, ENT and Ophthalmology go back to 1999 via the Unique book (to W-19) plus full papers 2019 to 2023.
+- **MUHS**: university questions (S = Summer, W = Winter, two-digit year). PSM, ENT and Ophthalmology go back to 1999 via the Unique book (to W-19) plus full papers 2019 to 2023. Short and long answer questions from the W-24 papers (PSM, ENT, FMT) and the S-24 papers (FMT supplementary, Ophthalmology old batch) were added from scans; their MCQs are not included because the papers carry no official key.
 
 Questions are grouped by chapter and topic, with how many sittings each has appeared in, a recent-surge flag, a recency slider, bullet mode, checkboxes with saved progress, and export.
 
