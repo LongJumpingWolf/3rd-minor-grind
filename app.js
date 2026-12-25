@@ -49,7 +49,8 @@
     }
   }
   function itemId(chNum, topicOrder, type, item) {
-    return `ch${chNum}-tp${topicOrder}-${type}-${item.n}`;
+    // key: set on questions that moved chapter, so saved ticks follow them
+    return item.key || `ch${chNum}-tp${topicOrder}-${type}-${item.n}`;
   }
 
   // computes { checked, total, percent } for a chapter, counting every
@@ -59,11 +60,11 @@
   function computeChapterProgress(ch) {
     let total = 0;
     let checked = 0;
-    ch.topics.forEach((t, topicIdx) => {
+    ch.topics.forEach((t) => {
       ["mcq", "saq", "laq"].forEach((type) => {
         t[type].forEach((item) => {
           total++;
-          if (checkedState[itemId(ch.num, topicIdx, type, item)]) checked++;
+          if (checkedState[itemId(ch.num, t.textbook_order, type, item)]) checked++;
         });
       });
     });
