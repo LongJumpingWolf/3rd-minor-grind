@@ -4,7 +4,7 @@ Sister site to [2nd-Prof-Grind](https://github.com/LongJumpingWolf/2nd-Prof-Grin
 
 **Subjects:** Forensic Medicine & Toxicology, Community Medicine (PSM), ENT, Ophthalmology, Paediatrics, General Medicine, OBG, General Surgery.
 
-**Chapters:** textbook order. Park (PSM), K.S. Narayan Reddy 33rd ed. (FMT), Dhingra 7th ed. (ENT), Thieme's Textbook of Ophthalmology, Ghai 8th ed. (Paediatrics), Archit Boloor 4th ed. (Medicine), Bailey & Love 28th ed. (Surgery and Orthopaedics), DC Dutta (Gynaecology). Obstetrics uses standard headings. Filing is automated.
+**Chapters:** textbook order. Park (PSM), K.S. Narayan Reddy 33rd ed. (FMT), Dhingra 7th ed. (ENT), Thieme's Textbook of Ophthalmology, Ghai 8th ed. (Paediatrics), Archit Boloor 4th ed. (Medicine), Bailey & Love 28th ed. (Surgery and Orthopaedics), DC Dutta (Gynaecology). Obstetrics uses standard headings. Filing is automated. Within a chapter, topics follow the textbook sequence (approximate for scanned books and obstetrics) and questions are listed most asked first.
 
 **Sources (Source filter):**
 - **In-house**: LTMMC Sion papers (tag `LTMMC-26`, March 2026).

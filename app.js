@@ -129,7 +129,7 @@
     RAW.forEach((ch) => {
       const topics = [];
       ch.topics.forEach((t) => {
-        const o = { name: t.name, textbook_order: t.textbook_order };
+        const o = { name: t.name, textbook_order: t.textbook_order, rank: t.rank };
         let freq = 0, recent = 0;
         ["mcq", "saq", "laq"].forEach((typ) => {
           o[typ] = t[typ].map(transformItem).filter(Boolean);
@@ -537,7 +537,8 @@
     if (sortMode === "frequency") {
       topics = topics.slice().sort((a, b) => b.freq - a.freq);
     } else {
-      topics = topics.slice().sort((a, b) => a.textbook_order - b.textbook_order);
+      // rank: position of the topic within its textbook chapter
+      topics = topics.slice().sort((a, b) => (a.rank ?? a.textbook_order) - (b.rank ?? b.textbook_order));
     }
     return topics;
   }
